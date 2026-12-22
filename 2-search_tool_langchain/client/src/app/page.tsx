@@ -163,11 +163,11 @@ export default function Home() {
               Examples:
               <br />
               <code className="rounded bg-gray-100 px-1 py-2 text-[12px]">
-                Top 10 engineering colleges in India 2025
+                Something recent (needs to be loaded from web)  : Top 10 engineering colleges in France 2026
               </code>
               <br />
               <code className="rounded bg-gray-100 px-1 py-2 text-[12px]">
-                Explain what docker is for beginners
+                Something known (doesn't need web)  : Explain what docker is for beginners
               </code>
             </div>
           </div>

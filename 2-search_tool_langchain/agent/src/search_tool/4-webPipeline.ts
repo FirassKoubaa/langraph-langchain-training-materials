@@ -13,7 +13,7 @@ import { RunnableLambda, RunnableSequence } from "@langchain/core/runnables";
 import { webSearch } from "../utils/webSearch";
 import { openUrl } from "../utils/openUrl";
 import { summarize } from "../utils/summarize";
-import { candidate } from "./types";
+import { candidate } from "./2-types";
 import { getChatModel } from "../shared/models";
 import { HumanMessage, SystemMessage } from "@langchain/core/messages";
 

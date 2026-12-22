@@ -2,10 +2,10 @@
 
 // Chaîne principale LCEL : elle orchestre les trois grandes étapes de la recherche.
 import { RunnableBranch, RunnableSequence } from "@langchain/core/runnables";
-import { webPath } from "./webPipeline";
-import { directPath } from "./directPipeline";
-import { routerStep } from "./routeStrategy";
-import { finalValidateAndPolish } from "./finalValidate";
+import { webPath } from "./4-webPipeline";
+import { directPath } from "./5-directPipeline";
+import { routerStep } from "./3-routeStrategy";
+import { finalValidateAndPolish } from "./6-finalValidate";
 import { SearchInput } from "../utils/schemas";
 
 // RunnableBranch sélectionne dynamiquement un chemin selon la propriété mode.

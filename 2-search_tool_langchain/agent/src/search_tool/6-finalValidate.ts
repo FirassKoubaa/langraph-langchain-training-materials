@@ -4,7 +4,7 @@
 // final polish
 
 import { RunnableLambda } from "@langchain/core/runnables";
-import { candidate } from "./types";
+import { candidate } from "./2-types";
 import { SearchAnswerSchema } from "../utils/schemas";
 import { getChatModel } from "../shared/models";
 import { HumanMessage, SystemMessage } from "@langchain/core/messages";

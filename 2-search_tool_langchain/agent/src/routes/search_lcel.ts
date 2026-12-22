@@ -1,7 +1,7 @@
 // Route Express responsable de recevoir les questions envoyées par le frontend.
 import { Router } from "express";
 import { SearchInputSchema } from "../utils/schemas";
-import { runSearch } from "../search_tool/searchChain";
+import { runSearch } from "../search_tool/8-searchChain";
 
 // Router dédié aux endpoints de recherche.
 export const searchRouter = Router();

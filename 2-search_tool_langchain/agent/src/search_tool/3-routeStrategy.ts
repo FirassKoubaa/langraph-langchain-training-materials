@@ -55,7 +55,7 @@ export function routeStrategy(q: string): "web" | "direct" {
   }
 }
 
-// Note : LCEL means "LangChain External Lookup"
+// Note : LCEL means "LangChain expression langage" (LangChain expression language)
 // Note : RunnableLambda is a utility to create a lambda function that can be executed with input validation and transformation.
 
 // Fonction pure qui valide l'entrée, détermine le mode de routage et retourne { q, mode }.
